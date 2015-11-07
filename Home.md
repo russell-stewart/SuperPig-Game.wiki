@@ -4,6 +4,7 @@
 * -Add laser vision carrot powerups
 * -Add theme music
 * -Add instructions and credits
+* -Add cheat codes
 * -Publish to a website
 * -Hide within Canvas
 
