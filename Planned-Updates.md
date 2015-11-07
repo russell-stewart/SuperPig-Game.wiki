@@ -1,5 +1,4 @@
-## Planned Updates:  
-(These updates should be released relatively soon.)  
+### The following updates should be released relatively soon:  
 * Add theme music
 * Add instructions and credits
 * Add cheat codes
