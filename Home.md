@@ -1,10 +1,3 @@
 # Welcome to the SuperPig Game wiki!  
 
-
-## Big Picture Updates:  
-(These may not be implemented, but are ideas on the table!)  
-* Add comic book-like plot line to game
-* Add new levels (Level ideas are listed below:)  
-1. Dance-Off
-2. Platform level running from Farmer Joe
-3. Final boss fight with Farmer Joe
+See the list of pages to the left for planned updates and credits.
