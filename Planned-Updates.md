@@ -1,5 +1,5 @@
 ### The following updates should be released relatively soon:  
-* Add theme music
+* Fix cloud-pig collision hitboxes
 * Add cheat codes
 * Publish to a website
 * Hide within Canvas
