@@ -1,8 +1,8 @@
 ### The following updates should be released relatively soon:  
-* Fix cloud-pig collision hatboxes
-* Add browser detection to fix cloud speeds across platforms
+* Fix cloud-pig collision hitboxes
+* Fix issue where game does weird stuff when you click while the game is playing  
+* Fix images not showing up on the instruction screen
 * Add cheat codes  
      -Infinite Lasers  
-     -Temporary Shields
-* Publish to a website
+     -Temporary Shields  
 * Hide within Canvas
