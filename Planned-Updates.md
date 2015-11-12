@@ -1,6 +1,5 @@
 ### The following updates should be released relatively soon:  
-* Fix cloud-pig collision hitboxes
-* Fix issue where game does weird stuff when you click while the game is playing  
+* Make cloud-pig collision hitboxes more realistic  
 * Fix images not showing up on the instruction screen
 * Add cheat codes  
      -Infinite Lasers  
