@@ -2,4 +2,5 @@
 * Make cloud-pig collision hitboxes more realistic  
 * Fix images not showing up on the instruction screen   
 * Hide within Canvas  
-* Add credits
+* Make it possible to fire lasers more often
+* Shooting clouds gives points (10)
