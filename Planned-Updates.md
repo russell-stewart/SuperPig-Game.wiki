@@ -1,5 +1,5 @@
 ### The following updates should be released relatively soon:  
-* Make cloud-pig collision hitboxes more realistic  
-* Fix images not showing up on the instruction screen   
+* Add Level 3 (Boss Fight Level)  
+* Add Comic Book Storyline  
 * Hide within Canvas  
 * Make it possible to fire lasers more often
